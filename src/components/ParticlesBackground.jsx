@@ -5,7 +5,7 @@ import { loadSlim } from "@tsparticles/slim";
 import { useTheme } from "../context/ThemeContext";
 
 export default function ParticlesBackground() {
-  const { theme } = useTheme(); 
+  const { theme } = useTheme();
   const [init, setInit] = useState(false);
 
   useEffect(() => {
@@ -21,29 +21,65 @@ export default function ParticlesBackground() {
   return (
     <Particles
       id="tsparticles"
+      key="space-particles"
       options={{
         background: {
-          
           color: {
             value: theme === "dark" ? "#020617" : "#ffffff",
           },
         },
+        interactivity: {
+          detectsOn: "window",
+          events: {
+            onHover: {
+              enable: true,
+              parallax: {
+                enable: true,
+                force: 100,
+                smooth: 10,
+              },
+            },
+            resize: true,
+          },
+        },
         particles: {
           number: {
-            value: 150,
-            density: { enable: true, area: 800 },
+            value: 180,
+            density: {
+              enable: true,
+              area: 800,
+            },
           },
           color: {
-            
-            value: theme === "dark" ? "#ffffff" : "#64748b",
+            value: [
+              "#ffffff",
+              "#60a5fa",
+              "#a78bfa",
+              "#f472b6",
+              "#facc15",
+            ],
           },
           shape: { type: "circle" },
-          opacity: { value: 1 },
-          size: { value: 2 },
+          opacity: {
+            value: { min: 0.1, max: 1 },
+            animation: {
+              enable: true,
+              speed: 0.5,
+              sync: false,
+            },
+          },
+          size: {
+            value: { min: 1, max: 2.5 },
+          },
           move: {
             enable: true,
-            speed: 0.3,
+            speed: 0.2,
+            direction: "none",
+            random: true,
+          
           },
+
+          
         },
       }}
       style={{
