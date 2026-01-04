@@ -1,15 +1,17 @@
 import { ThemeProvider } from "./context/ThemeContext";
 import ParticlesBackground from "./components/ParticlesBackground";
+import Hero from "./components/Hero";
+
 
 function App() {
-  return (
-    <ThemeProvider>
-      <ParticlesBackground />
 
-      <main className="relative z-10 min-h-screen">
-        {/* Tu contenido aquí */}
-      </main>
-    </ThemeProvider>
+  return (
+<ThemeProvider>
+  <ParticlesBackground />
+    <Hero />  
+
+</ThemeProvider>
+
   );
 }
 

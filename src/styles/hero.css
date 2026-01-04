@@ -1,0 +1,40 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 10;
+}
+
+.hero_content {
+  max-width: 900px;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.hero_title {
+  
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  font-weight: 700;
+  margin: 0;
+}
+
+.hero_subtitle {
+  margin-top: 1rem;
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.hero_description {
+
+  margin-top: 1.5rem;
+  font-size: 1.05rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0.75;
+  line-height: 1.6;
+}
+

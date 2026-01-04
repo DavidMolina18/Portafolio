@@ -1,3 +1,7 @@
 {
-  "app.test": "Hi, I'm David Molina"
+  "hero.name": "David Molina Urrego",
+  "hero.role": "Software Engineering Student",
+  "hero.description": "I build modern, accessible and scalable web applications.",
+  "hero.projects": "Projects",
+  "hero.contact": "Contact"
 }

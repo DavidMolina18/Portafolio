@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import Particles from "@tsparticles/react";
 import { initParticlesEngine } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
+import { loadEmittersPlugin } from "@tsparticles/plugin-emitters";
 import { useTheme } from "../context/ThemeContext";
 
 export default function ParticlesBackground() {
@@ -10,6 +11,7 @@ export default function ParticlesBackground() {
 
   useEffect(() => {
     initParticlesEngine(async (engine) => {
+      await loadEmittersPlugin(engine);
       await loadSlim(engine);
     }).then(() => {
       setInit(true);
@@ -19,10 +21,18 @@ export default function ParticlesBackground() {
   if (!init) return null;
 
   return (
+  <div
+    className="fixed inset-0 z-0 pointer-events-none"
+  >
     <Particles
       id="tsparticles"
       key="space-particles"
       options={{
+
+        fullScreen: {
+          enable: true,
+          zIndex: -10,
+        },
         background: {
           color: {
             value: theme === "dark" ? "#020617" : "#ffffff",
@@ -33,9 +43,10 @@ export default function ParticlesBackground() {
           events: {
             onHover: {
               enable: true,
+              mode: [],
               parallax: {
                 enable: true,
-                force: 100,
+                force: 60,
                 smooth: 10,
               },
             },
@@ -45,10 +56,7 @@ export default function ParticlesBackground() {
         particles: {
           number: {
             value: 180,
-            density: {
-              enable: true,
-              area: 800,
-            },
+            density: { enable: true, area: 800 },
           },
           color: {
             value: [
@@ -68,25 +76,17 @@ export default function ParticlesBackground() {
               sync: false,
             },
           },
-          size: {
-            value: { min: 1, max: 2.5 },
-          },
+          size: { value: { min: 1, max: 2.5 } },
           move: {
             enable: true,
             speed: 0.2,
             direction: "none",
             random: true,
-          
           },
-
-          
         },
       }}
-      style={{
-        position: "fixed",
-        inset: 0,
-        zIndex: -1,
-      }}
     />
-  );
+  </div>
+);
+
 }

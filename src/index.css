@@ -1,10 +1,66 @@
-@import 'tailwindcss';
+/* ❌ Tailwind eliminado */
+
+/* ===== Importa tu theme ===== */
 @import './styles/theme.css';
 
+/* ===== Inter (Body) ===== */
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/inter/Inter-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/inter/Inter-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
 
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/inter/Inter-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===== Space Grotesk (Headings) ===== */
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('./assets/fonts/spacegrotesk/SpaceGrotesk-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('./assets/fonts/spacegrotesk/SpaceGrotesk-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===== Variables globales ===== */
+:root {
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+}
+
+/* ===== Base ===== */
 body {
+  margin: 0;
   background-color: var(--bg);
   color: var(--text);
+  font-family: var(--font-body);
   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ===== Headings ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
 }

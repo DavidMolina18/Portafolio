@@ -1,3 +1,7 @@
 {
-  "app.test": "Hola, soy David Molina"
+  "hero.name": "David Molina Urrego",
+  "hero.role": "Estudiante de Ingeniería de Software",
+  "hero.description": "Desarrollo aplicaciones web modernas, accesibles y escalables.",
+  "hero.projects": "Proyectos",
+  "hero.contact": "Contacto"
 }
