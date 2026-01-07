@@ -1,7 +1,8 @@
 {
-  "hero.name": "David Molina Urrego",
-  "hero.role": "Software Engineering Student",
-  "hero.description": "I build modern, accessible and scalable web applications.",
-  "hero.projects": "Projects",
-  "hero.contact": "Contact"
+  "hero":{
+  "name": "David Molina Urrego",
+  "role": "Software Engineering Student",
+  "description": "I build modern, accessible and scalable web applications."
+
+  }
 }

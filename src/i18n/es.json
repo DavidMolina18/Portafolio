@@ -1,7 +1,7 @@
 {
-  "hero.name": "David Molina Urrego",
-  "hero.role": "Estudiante de Ingeniería de Software",
-  "hero.description": "Desarrollo aplicaciones web modernas, accesibles y escalables.",
-  "hero.projects": "Proyectos",
-  "hero.contact": "Contacto"
+  "hero": {
+  "name": "David Molina Urrego",
+  "role": "Estudiante de Ingeniería de Software",
+  "description": "Desarrollo aplicaciones web modernas, accesibles y escalables."
+  }
 }
