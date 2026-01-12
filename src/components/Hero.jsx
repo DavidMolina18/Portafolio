@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
-import "../styles/hero.css";
+import "../styles/Hero.css";
 import { DotLottieReact } from '@lottiefiles/dotlottie-react';
 import programador from "../assets/animations/programador.lottie";
 import { motion } from "framer-motion";

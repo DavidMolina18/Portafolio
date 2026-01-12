@@ -1,4 +1,13 @@
 {
+
+ "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "tech": "Tecnologías",
+    "contact": "Contacto"
+  },
+  
   "hero": {
   "name": "David Molina Urrego",
   "role": "Estudiante de Ingeniería de Software",

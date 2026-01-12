@@ -1,8 +1,18 @@
 {
+ "nav": {
+    "home": "Home",
+    "about": "About Me",
+    "projects": "Projects",
+    "tech": "Tech Stack",
+    "contact": "Contact"
+  },
+  
   "hero":{
   "name": "David Molina Urrego",
   "role": "Software Engineering Student",
   "description": "I build modern, accessible and scalable web applications."
 
   }
+
+
 }
