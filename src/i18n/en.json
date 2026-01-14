@@ -11,7 +11,12 @@
   "name": "David Molina Urrego",
   "role": "Software Engineering Student",
   "description": "I build modern, accessible and scalable web applications."
+  },
 
+  "about": {
+    "title": "About Me",
+    "description": "I am a developer passionate about creating digital universes. I specialize in building web experiences that not only work but feel alive. When I'm not coding, I'm exploring new technologies or designing futuristic interfaces.",
+    "button": "Download CV"
   }
 
 

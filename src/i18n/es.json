@@ -12,5 +12,11 @@
   "name": "David Molina Urrego",
   "role": "Estudiante de Ingeniería de Software",
   "description": "Desarrollo aplicaciones web modernas, accesibles y escalables."
+  },
+
+  "about": {
+    "title": "Sobre Mí",
+    "description": "Soy un desarrollador apasionado por crear universos digitales. Me especializo en construir experiencias web que no solo funcionan, sino que se sienten vivas. Cuando no estoy programando, estoy explorando nuevas tecnologías o diseñando interfaces futuristas.",
+    "button": "Descargar CV"
   }
 }
