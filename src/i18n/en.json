@@ -17,7 +17,21 @@
     "title": "About Me",
     "description": "I am a developer passionate about creating digital universes. I specialize in building web experiences that not only work but feel alive. When I'm not coding, I'm exploring new technologies or designing futuristic interfaces.",
     "button": "Download CV"
+  },
+  
+  "projects": {
+  "title": "My Projects",
+  "demo": "Live Demo",
+  "code": "View Code",
+  "p1": {
+    "title": "E-commerce: Pinküino Cosmetics",
+    "description": "E-commerce developed with React and Supabase. It features dynamic components and enables efficient inventory and image management via SQL, ensuring a consistent visual identity for the brand."
+  },
+  "p2": {
+    "title": "Digital Menu",
+    "description": "Interactive web application built with React and Framer Motion. It stands out for its scalable component architecture, dynamic data rendering, image optimization (WebP) for fast loading, and an elegant user interface focused on the customer experience."
   }
+}
 
 
 }

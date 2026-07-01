@@ -3,6 +3,7 @@ import ParticlesBackground from "./components/ParticlesBackground";
 import Hero from "./components/Hero";
 import SpaceNavBar from "./components/SpaceNavBar";
 import AboutMe from "./components/AboutMe";
+import Projects from "./components/Projects";
 
 function App() {
 
@@ -19,6 +20,9 @@ function App() {
       <AboutMe />
     </div>
   
+      <div id = 'projects'>
+      <Projects />
+    </div>
 
 </ThemeProvider>
 
