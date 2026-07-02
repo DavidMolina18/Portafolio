@@ -4,6 +4,8 @@ import Hero from "./components/Hero";
 import SpaceNavBar from "./components/SpaceNavBar";
 import AboutMe from "./components/AboutMe";
 import Projects from "./components/Projects";
+import Technologies from "./components/Technologies";
+import Contact from "./components/Contact";
 
 function App() {
 
@@ -22,6 +24,14 @@ function App() {
   
       <div id = 'projects'>
       <Projects />
+    </div>
+
+    <div id = 'tech'>
+      <Technologies />
+    </div>
+
+    <div id = 'contact'>
+      <Contact />
     </div>
 
 </ThemeProvider>

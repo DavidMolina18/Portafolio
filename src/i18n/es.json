@@ -31,5 +31,24 @@
   "title": "Menú Digital",
   "description": "Aplicación web interactiva desarrollada con React y Framer Motion. Destaca por una arquitectura de componentes escalable, renderizado dinámico de datos, optimización de imágenes (WebP) para carga rápida y una interfaz de usuario elegante enfocada en la experiencia del cliente."
     }
-  }
+  },
+
+  "tech": {
+  "title": "Tecnologías"
+},
+
+"contact": {
+  "title": "Iniciar Transmisión",
+  "subtitle": "Conectemos",
+  "infoText": "Prepara tus coordenadas y envíame un mensaje. Ya sea para un proyecto, una consulta o simplemente para saludar desde otro planeta.",
+  "name": "Nombre",
+  "namePlaceholder": "Tu nombre",
+  "email": "Correo Electrónico",
+  "emailPlaceholder": "tu@galaxia.com",
+  "message": "Mensaje",
+  "messagePlaceholder": "Escribe tu transmisión aquí...",
+  "send": "Enviar Mensaje",
+  "location": "Medellín, Colombia"
+}
+
 }

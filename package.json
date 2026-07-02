@@ -12,7 +12,7 @@
   "dependencies": {
     "@lottiefiles/dotlottie-react": "^0.17.12",
     "@react-three/drei": "^10.7.7",
-    "@react-three/fiber": "^9.4.2",
+    "@react-three/fiber": "^9.6.1",
     "@tsparticles/plugin-emitters": "^3.9.1",
     "@tsparticles/react": "^3.0.0",
     "@tsparticles/slim": "^3.9.1",

@@ -31,6 +31,24 @@
     "title": "Digital Menu",
     "description": "Interactive web application built with React and Framer Motion. It stands out for its scalable component architecture, dynamic data rendering, image optimization (WebP) for fast loading, and an elegant user interface focused on the customer experience."
   }
+},
+
+"tech": {
+  "title": "Tech Stack"
+},
+
+"contact": {
+  "title": "Start Transmission",
+  "subtitle": "Let's Connect",
+  "infoText": "Set your coordinates and send me a message. Whether it's for a project, an inquiry, or just to say hello from another planet.",
+  "name": "Name",
+  "namePlaceholder": "Your name",
+  "email": "Email",
+  "emailPlaceholder": "you@galaxy.com",
+  "message": "Message",
+  "messagePlaceholder": "Write your transmission here...",
+  "send": "Send Message",
+  "location": "Medellin, Colombia"
 }
 
 
