@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <!-- Degradado de morado neón a azul espacial -->
+    <linearGradient id="neonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+  </defs>
+
+  <!-- Letras DM centradas -->
+  <text 
+    x="50%" 
+    y="68%" 
+    font-family="system-ui, -apple-system, sans-serif" 
+    font-size="340" 
+    font-weight="900" 
+    fill="url(#neonGradient)" 
+    text-anchor="middle" 
+    letter-spacing="-15"
+  >
+    DM
+  </text>
+</svg>

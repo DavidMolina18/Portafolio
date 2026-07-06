@@ -1,0 +1,41 @@
+.site-footer {
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  margin-top: 4rem; 
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.site-footer.light {
+  background: rgba(255, 255, 255, 0.3);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 768px) {
+  .site-footer {
+    justify-content: center;
+  }
+}
+
+.footer-content p {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 6px; 
+}
+
+.rocket {
+  display: inline-block;
+  cursor: default;
+  transition: transform 0.3s ease;
+}
+
+.rocket:hover {
+  transform: translateY(-5px) translateX(5px) rotate(15deg);
+}

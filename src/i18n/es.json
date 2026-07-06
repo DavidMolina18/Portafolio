@@ -38,17 +38,22 @@
 },
 
 "contact": {
-  "title": "Iniciar Transmisión",
+  "title": "Ponte en Contacto",
   "subtitle": "Conectemos",
-  "infoText": "Prepara tus coordenadas y envíame un mensaje. Ya sea para un proyecto, una consulta o simplemente para saludar desde otro planeta.",
+  "infoText": "¿Tienes un proyecto en mente o alguna pregunta? Escríbeme y me pondré en contacto contigo lo antes posible.",
   "name": "Nombre",
   "namePlaceholder": "Tu nombre",
   "email": "Correo Electrónico",
-  "emailPlaceholder": "tu@galaxia.com",
+  "emailPlaceholder": "tu@correo.com",
   "message": "Mensaje",
-  "messagePlaceholder": "Escribe tu transmisión aquí...",
+  "messagePlaceholder": "Escribe tu mensaje aquí...",
   "send": "Enviar Mensaje",
   "location": "Medellín, Colombia"
+},
+
+"footer": {
+  "madeWith": "Hecho ",
+  "by": "por"
 }
 
 }

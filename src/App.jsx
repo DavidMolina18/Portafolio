@@ -6,11 +6,14 @@ import AboutMe from "./components/AboutMe";
 import Projects from "./components/Projects";
 import Technologies from "./components/Technologies";
 import Contact from "./components/Contact";
+import CustomCursor from "./components/CustomCursor";
+import Footer from "./components/Footer";
 
 function App() {
 
   return (
 <ThemeProvider>
+  <CustomCursor />
   <ParticlesBackground />
     <SpaceNavBar /> 
      
@@ -34,6 +37,7 @@ function App() {
       <Contact />
     </div>
 
+    <Footer />
 </ThemeProvider>
 
   );

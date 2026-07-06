@@ -1,7 +1,9 @@
-import React from 'react';
+
+import React, { useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { useTheme } from '../context/ThemeContext';
+import emailjs from '@emailjs/browser';
 import { Send, Mail, MapPin, Rocket } from 'lucide-react';
 import Planeta3D from './Planeta3D';
 import '../styles/Contact.css';
@@ -11,7 +13,30 @@ const Contact = () => {
   const { theme } = useTheme();
   const isDark = theme === 'dark';
 
-  // Animaciones
+  const form = useRef();
+  const [isSending, setIsSending] = useState(false);
+
+  const sendEmail = (e) => {
+    e.preventDefault();
+    setIsSending(true);
+
+    emailjs.sendForm(
+      'service_ekias2r', 
+      'template_o5nj0oj', 
+      form.current, 
+      'BVpCy_uhv1GaP2vDc'
+    )
+    .then((result) => {
+        console.log(result.text);
+        alert("¡Mensaje enviado con éxito! Me pondré en contacto pronto.");
+        form.current.reset(); 
+        setIsSending(false);
+    }, (error) => {
+        console.log(error.text);
+        alert("Hubo un error al enviar el mensaje. Por favor, intenta de nuevo.");
+        setIsSending(false);
+    });
+  };
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: { 
@@ -72,21 +97,19 @@ const Contact = () => {
         </motion.div>
 
 
-        {/* COLUMNA DERECHA: Formulario */}
+        
         <motion.div variants={itemRight} className="contact-form-wrapper">
-          <form 
+         <form 
+            ref={form} 
             className={`space-form ${isDark ? 'dark' : 'light'}`}
-            onSubmit={(e) => {
-              e.preventDefault();
-              alert("Sistema de envío en construcción 🚀"); 
-              // Aquí luego conectaremos EmailJS o tu backend
-            }}
+            onSubmit={sendEmail}
           >
             <div className="form-group">
-              <label htmlFor="name" className="form-label">{t('contact.name')}</label>
+              <label htmlFor="user_name" className="form-label">{t('contact.name')}</label>
               <input 
                 type="text" 
-                id="name" 
+                name="user_name" 
+                id="user_name" 
                 className="form-input" 
                 placeholder={t('contact.namePlaceholder')} 
                 required 
@@ -94,10 +117,11 @@ const Contact = () => {
             </div>
 
             <div className="form-group">
-              <label htmlFor="email" className="form-label">{t('contact.email')}</label>
+              <label htmlFor="user_email" className="form-label">{t('contact.email')}</label>
               <input 
                 type="email" 
-                id="email" 
+                name="user_email" 
+                id="user_email" 
                 className="form-input" 
                 placeholder={t('contact.emailPlaceholder')} 
                 required 
@@ -107,6 +131,7 @@ const Contact = () => {
             <div className="form-group">
               <label htmlFor="message" className="form-label">{t('contact.message')}</label>
               <textarea 
+                name="message" 
                 id="message" 
                 className="form-input" 
                 placeholder={t('contact.messagePlaceholder')} 
@@ -114,9 +139,9 @@ const Contact = () => {
               ></textarea>
             </div>
 
-            <button type="submit" className="submit-btn">
+            <button type="submit" className="submit-btn" disabled={isSending}>
               <Rocket size={20} />
-              {t('contact.send')}
+              {isSending ? "Enviando..." : t('contact.send')}
             </button>
           </form>
         </motion.div>

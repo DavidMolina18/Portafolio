@@ -38,18 +38,22 @@
 },
 
 "contact": {
-  "title": "Start Transmission",
+  "title": "Get in Touch",
   "subtitle": "Let's Connect",
-  "infoText": "Set your coordinates and send me a message. Whether it's for a project, an inquiry, or just to say hello from another planet.",
+  "infoText": "Do you have a project in mind or any questions? Drop me a message and I'll get back to you as soon as possible.",
   "name": "Name",
   "namePlaceholder": "Your name",
   "email": "Email",
-  "emailPlaceholder": "you@galaxy.com",
+  "emailPlaceholder": "you@email.com",
   "message": "Message",
-  "messagePlaceholder": "Write your transmission here...",
+  "messagePlaceholder": "Write your message here...",
   "send": "Send Message",
   "location": "Medellin, Colombia"
-}
+},
 
+"footer": {
+  "madeWith": "Made ",
+  "by": "by"
+}
 
 }
