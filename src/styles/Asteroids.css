@@ -1,0 +1,36 @@
+.asteroids-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none; 
+  z-index: -1; 
+  overflow: hidden; 
+}
+
+
+.asteroid {
+  position: absolute;
+  left: -100px;   
+  animation-name: flyAcross;
+  animation-timing-function: linear; 
+  animation-fill-mode: forwards;
+}
+
+.asteroid svg {
+  width: 100%;
+  height: 100%;
+}
+
+
+@keyframes flyAcross {
+  0% {
+    
+    transform: translateX(0) translateY(0) rotate(0deg);
+  }
+  100% {
+    
+    transform: translateX(calc(100vw + 200px)) translateY(30vh) rotate(360deg);
+  }
+}

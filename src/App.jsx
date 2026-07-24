@@ -8,6 +8,7 @@ import Technologies from "./components/Technologies";
 import Contact from "./components/Contact";
 import CustomCursor from "./components/CustomCursor";
 import Footer from "./components/Footer";
+import AsteroidsBackground from "./components/Asteroids";
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
 <ThemeProvider>
   <CustomCursor />
   <ParticlesBackground />
+  <AsteroidsBackground />
     <SpaceNavBar /> 
      
     <div id = 'home'>
