@@ -1,3 +1,4 @@
+import React, { useState } from 'react';
 import { ThemeProvider } from "./context/ThemeContext";
 import ParticlesBackground from "./components/ParticlesBackground";
 import Hero from "./components/Hero";
@@ -6,21 +7,25 @@ import AboutMe from "./components/AboutMe";
 import Projects from "./components/Projects";
 import Technologies from "./components/Technologies";
 import Contact from "./components/Contact";
-import CustomCursor from "./components/CustomCursor";
 import Footer from "./components/Footer";
 import AsteroidsBackground from "./components/Asteroids";
+import IntroScreen from "./components/IntroScreen";
+
 
 function App() {
+  const [introFinished, setIntroFinished] = useState(false);
+
 
   return (
 <ThemeProvider>
-  <CustomCursor />
+
   <ParticlesBackground />
+  <IntroScreen onComplete={() => setIntroFinished(true)} />
   <AsteroidsBackground />
     <SpaceNavBar /> 
      
     <div id = 'home'>
-  <Hero />  
+  <Hero startAnimation={introFinished}/>  
     </div>
 
     <div id = 'about'>

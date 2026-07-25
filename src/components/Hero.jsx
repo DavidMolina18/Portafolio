@@ -5,7 +5,7 @@ import { DotLottieReact } from '@lottiefiles/dotlottie-react';
 import programador from "../assets/animations/programador.lottie";
 import { motion } from "framer-motion";
 
-export default function Hero() {
+export default function Hero({startAnimation}) {
   const { t } = useTranslation();
   const [dotLottie, setDotLottie] = useState(null);
 
@@ -55,7 +55,13 @@ export default function Hero() {
       dotLottie.removeEventListener("complete", onComplete);
     };
   }, [dotLottie]);
-
+ 
+    useEffect(() => {
+    if (dotLottie && startAnimation) {
+      dotLottie.play();
+    }
+  }, [dotLottie, startAnimation]);
+  
   return (
 
     <section className="hero" id="inicio">
@@ -64,7 +70,7 @@ export default function Hero() {
         <motion.div 
           className="hero_visual"
           initial={{ opacity: 0, y: 1000 }}
-          animate={{ opacity: 1, y:0}}
+          animate={ startAnimation ? {opacity: 1, y:0} : {opacity: 0, y: 1000}}
           transition={{ duration: 1, ease: "easeOut" }}
         >
          <motion.div
@@ -81,7 +87,6 @@ export default function Hero() {
           >
              <DotLottieReact
                src={programador}
-               autoplay
                loop={false}
                speed={0.8} 
                dotLottieRefCallback={dotLottieRefCallback}
@@ -94,7 +99,7 @@ export default function Hero() {
           className="hero_text_info"
           variants={containerVariants} 
           initial="hidden"             
-          animate="visible"           
+          animate={startAnimation ? "visible" : "hidden"}           
         >
              
           <motion.h1 className="hero_title" variants={itemVariants}>
