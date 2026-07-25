@@ -10,11 +10,11 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import AsteroidsBackground from "./components/Asteroids";
 import IntroScreen from "./components/IntroScreen";
-
+import SplashCursor from './components/SplashCursor';
 
 function App() {
   const [introFinished, setIntroFinished] = useState(false);
-
+  
 
   return (
 <ThemeProvider>
@@ -22,6 +22,7 @@ function App() {
   <ParticlesBackground />
   <IntroScreen onComplete={() => setIntroFinished(true)} />
   <AsteroidsBackground />
+  <SplashCursor />
     <SpaceNavBar /> 
      
     <div id = 'home'>
